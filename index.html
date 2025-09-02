@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transporte en Motos: Eficiencia y Estilo</title>
+  <meta name="description" content="Explora las ventajas, tipos, seguridad, mantenimiento y cultura del transporte en motos.">
+  <meta name="keywords" content="motos, transporte, seguridad, mantenimiento, motos eléctricas, cultura motera">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #333;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #990000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px; /* deja espacio para menú fijo */
+    }
+    h1 { font-size: 36px; }
+    .content { padding: 20px; background-color: #222; }
+
+    /* Menú superior fijo */
+    .menu-superior {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(34, 34, 34, 0.9);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 8px 0;
+      z-index: 2000;
+    }
+    .menu-superior a {
+      text-decoration: none;
+      color: #ffcc00;
+      font-size: 14px;
+      padding: 6px 10px;
+      border-radius: 4px;
+      transition: background 0.3s, color 0.3s;
+    }
+    .menu-superior a:hover {
+      background: #ff3333;
+      color: #fff;
+    }
+    @media (max-width: 600px) {
+      .menu-superior {
+        flex-direction: column;
+        gap: 4px;
+        padding: 6px 0;
+      }
+      .menu-superior a {
+        font-size: 12px;
+      }
+    }
+
+    /* Subtemas */
+    .subtema { margin-bottom: 40px; border-bottom: 2px solid #990000; padding-bottom: 20px; }
+    .subtema h2 { color: #ffcc00; font-size: 28px; }
+    .subtema img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .subtema img:hover { transform: scale(1.05); }
+    .subtema p, .subtema ul { font-size: 18px; line-height: 1.6; }
+
+    /* Videos */
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      margin: 20px 0;
+      overflow: hidden;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Enlaces finales */
+    .enlaces {
+      display: flex; justify-content: center;
+      gap: 30px; margin-top: 40px;
+    }
+    .enlaces a {
+      text-decoration: none;
+      color: #ffcc00;
+      font-size: 20px;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .enlaces a:hover { color: #ffffff; transform: scale(1.1); }
+
+    /* Botón volver arriba */
+    #btn-arriba {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #990000;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+      opacity: 0;
+      z-index: 2000;
+      transition: opacity 0.3s, background 0.3s;
+    }
+    #btn-arriba:hover { background: #ff3333; }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      h1 { font-size: 28px; }
+      .subtema h2 { font-size: 22px; }
+      .subtema p { font-size: 16px; }
+    }
+    @media (max-width: 400px) {
+      .subtema img { max-width: 95%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú superior -->
+  <nav class="menu-superior">
+    <a href="#ventajas">Ventajas</a>
+    <a href="#tipos">Tipos de Motos</a>
+    <a href="#seguridad">Seguridad</a>
+    <a href="#mantenimiento">Mantenimiento</a>
+    <a href="#impacto">Impacto Ambiental</a>
+    <a href="#subtema6">Tecnología</a>
+    <a href="#subtema7">Economía</a>
+    <a href="#subtema8">Motos Eléctricas</a>
+    <a href="#subtema9">Cultura Motera</a>
+    <a href="#subtema10">Comparativa</a>
+  </nav>
+
+  <header id="top">
+    <h1>Transporte en Motos: Eficiencia y Estilo</h1>
+    <p>Explora el mundo del transporte en motos, sus ventajas, tipos, seguridad y más.</p>
+  </header>
+
+  <div class="content">
+    <!-- Subtemas 1 a 5 -->
+  <div class="subtema" id="ventajas">
+    <h2>1. Ventajas del Transporte en Motos</h2>
+    <p>Las motos permiten moverse rápidamente entre el tráfico, reduciendo tiempos de traslado y costos de combustible. Su agilidad las convierte en el medio ideal para quienes viven en ciudades congestionadas. Además, el estacionamiento es mucho más sencillo y económico.</p>
+    <p>Otro punto clave es su bajo consumo de combustible comparado con autos, lo que se traduce en un ahorro considerable mensual. También contribuyen a la reducción de la huella de carbono, haciendo que cada trayecto sea más eficiente.</p>
+    <p>La experiencia de manejo también es única: el contacto directo con el entorno genera sensaciones de libertad y adrenalina imposibles de replicar en otros transportes.</p>
+    <img src="img/i1.jpeg" alt="Ventajas del transporte en motos" loading="lazy" />
+  </div>
+
+  <div class="subtema" id="tipos">
+    <h2>2. Tipos de Motos para Transporte</h2>
+    <ul>
+      <li><strong>Scooters:</strong> Compactas, económicas y perfectas para la ciudad.</li>
+      <li><strong>Deportivas:</strong> Diseñadas para velocidad, con gran rendimiento en carretera.</li>
+      <li><strong>Touring:</strong> Ideales para viajes largos, cómodas y con gran autonomía.</li>
+      <li><strong>Naked:</strong> Versátiles y equilibradas, pensadas para uso mixto.</li>
+    </ul>
+    <p>Además, existen motos eléctricas y híbridas que están revolucionando el transporte. Cada tipo se adapta a necesidades específicas: desde movilidad diaria hasta aventuras en carretera abierta.</p>
+    <p>Elegir la moto correcta depende del presupuesto, el estilo de conducción y el propósito principal (trabajo, ocio o viajes largos).</p>
+    <img src="img/i2.jpeg" alt="Tipos de motos para transporte" loading="lazy" />
+  </div>
+
+  <div class="subtema" id="seguridad">
+    <h2>3. Seguridad en el Transporte en Motos</h2>
+    <p>La seguridad en moto depende de la responsabilidad del conductor. El uso del casco es obligatorio y reduce hasta un 70% la posibilidad de lesiones graves en accidentes. Además, guantes, chaquetas reforzadas y botas ofrecen protección adicional.</p>
+    <p>Es fundamental respetar las normas de tránsito, mantener una velocidad prudente y estar siempre atentos al entorno. La educación vial para motociclistas es clave en la reducción de accidentes.</p>
+    <img src="img/i3.jpeg" alt="Seguridad en el transporte en motos" loading="lazy" />
+  </div>
+
+  <div class="subtema" id="mantenimiento">
+    <h2>4. Mantenimiento de la Moto</h2>
+    <p>Un mantenimiento adecuado prolonga la vida útil de la moto. Cambios de aceite regulares, revisión de frenos, llantas y cadena son tareas básicas que todo motociclista debe realizar. Esto no solo mejora el rendimiento, sino también la seguridad.</p>
+    <p>La limpieza frecuente evita la corrosión y detecta daños ocultos. Además, es recomendable llevar la moto a servicio técnico cada cierto kilometraje para garantizar su buen funcionamiento.</p>
+    <img src="img/i4.jpeg" alt="Mantenimiento de la moto" loading="lazy" />
+  </div>
+
+  <div class="subtema" id="impacto">
+    <h2>5. Impacto Ambiental del Transporte en Motos</h2>
+    <p>Las motos emiten menos gases contaminantes que los automóviles, consumen menos recursos y generan menor congestión vial. Esto ayuda a disminuir la contaminación ambiental y acústica.</p>
+    <p>El uso de motos eléctricas y de baja cilindrada está contribuyendo a la transición hacia ciudades más sostenibles. Sin embargo, el reto es promover prácticas de conducción responsable y un mantenimiento que evite fugas y emisiones innecesarias.</p>
+    <img src="img/i5.jpeg" alt="Impacto ambiental de las motos" loading="lazy" />
+  </div>
+
+    <!-- Primer video al inicio -->
+    <h2>Video Informativo: Motos en la Actualidad</h2>
+    <div id="player1" class="video-container">
+      <iframe src="https://www.youtube.com/embed/lQ4TPt-c7jY?autoplay=1&mute=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+   <!-- Subtemas 6-10 -->
+  <section class="subtema" id="subtema6">
+    <h2>6. Tecnología en Motos Modernas</h2>
+    <p>Las motos actuales incorporan innovaciones como sistemas ABS, control de tracción, conectividad Bluetooth, navegación GPS y pantallas digitales TFT. Estos avances mejoran la seguridad, el confort y la experiencia de conducción. Las marcas líderes integran sensores inteligentes para adaptar el rendimiento a diferentes terrenos, incluso ofreciendo mapas de potencia configurables. Estas características hacen que conducir sea más intuitivo y seguro. La tecnología ha dejado de ser un lujo para convertirse en un estándar, incluso en modelos de gama media, facilitando la vida de los motociclistas urbanos y aventureros.</p>
+    <img src="img/i6.jpeg" alt="Tecnología en motos" loading="lazy">
+  </section>
+
+  <section class="subtema" id="subtema7">
+    <h2>7. Impacto Económico del Uso de Motos</h2>
+    <p>Las motos representan una solución económica para muchas personas. No solo por su bajo consumo de combustible, sino también por sus bajos costos de mantenimiento, repuestos accesibles y seguros más económicos. En ciudades congestionadas, las motos ayudan a reducir horas perdidas en tráfico, lo que se traduce en mayor productividad. También permiten a repartidores, mensajeros y emprendedores optimizar tiempos y costos de logística. En muchos países, las motos generan empleo directo e indirecto, desde mecánicos hasta fabricantes de accesorios. Su accesibilidad económica es clave para sectores populares y clase media.</p>
+    <img src="img/i7.jpeg" alt="Impacto económico" loading="lazy">
+  </section>
+
+  <section class="subtema" id="subtema8">
+    <h2>8. Motos Eléctricas: Futuro del Transporte Urbano</h2>
+    <p>Las motos eléctricas están ganando protagonismo por su eficiencia energética y respeto al medio ambiente. No emiten gases contaminantes y tienen un coste operativo muy bajo: no requieren gasolina, su mantenimiento es mínimo y se pueden recargar en casa. Además, son silenciosas, lo que reduce la contaminación acústica. Con incentivos gubernamentales en muchas regiones y mejoras en autonomía y rendimiento, se están convirtiendo en la alternativa preferida para desplazamientos urbanos. Aunque su precio inicial aún es elevado, se amortiza rápidamente por sus beneficios económicos y ecológicos.</p>
+    <img src="img/i8.jpeg" alt="Motos eléctricas" loading="lazy">
+  </section>
+
+  <section class="subtema" id="subtema9">
+    <h2>9. La Cultura Motera: Más que un Medio de Transporte</h2>
+    <p>La moto no solo es una herramienta de transporte, sino también un símbolo de libertad, rebeldía y estilo de vida. Clubes moteros, eventos y rutas organizadas fomentan el compañerismo y la identidad de grupo. La cultura motera se refleja también en la moda, el arte y el cine. Para muchos, conducir una moto representa una conexión espiritual con el camino, con la naturaleza y consigo mismos. Esta cultura ha creado una comunidad global que trasciende fronteras, edades y clases sociales, unida por la pasión por las dos ruedas.</p>
+    <img src="img/i9.jpeg" alt="Cultura motera" loading="lazy">
+  </section>
+
+  <section class="subtema" id="subtema10">
+    <h2>10. Comparativa: Motos vs Otros Medios de Transporte</h2>
+    <p>Comparadas con automóviles, las motos ocupan menos espacio, consumen menos combustible y contaminan menos. Frente al transporte público, ofrecen autonomía y flexibilidad. A diferencia de las bicicletas, permiten recorrer mayores distancias sin fatiga. No obstante, también tienen desventajas: son más vulnerables a accidentes y condiciones climáticas. Elegir entre una moto y otros medios depende de las necesidades del usuario, del contexto urbano, del presupuesto y del estilo de vida. Las motos siguen siendo una opción equilibrada entre eficiencia, economía y movilidad.</p>
+    <img src="img/i10.jpeg" alt="Comparativa transporte" loading="lazy">
+  </section>
+
+
+    <!-- Documental al final -->
+    <h2>Documental: El Mundo de las Motos</h2>
+    <div id="player3" class="video-container">
+      <iframe src="https://www.youtube.com/embed/rkNqWB24zLs?autoplay=1&mute=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+  </div>
+
+  <!-- Enlaces finales -->
+  <div class="enlaces">
+    <a href="https://www.harley-davidson.com" target="_blank">Harley-Davidson</a>
+    <a href="https://www.yamaha-motor.eu" target="_blank">Yamaha</a>
+    <a href="https://www.honda.mx/motos" target="_blank">Honda Motos</a>
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button id="btn-arriba" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">↑</button>
+
+  <script>
+    // Botón volver arriba
+    window.addEventListener('scroll', function() {
+      const btn = document.getElementById('btn-arriba');
+      if(window.scrollY > 300){
+        btn.style.display = 'block';
+        btn.style.opacity = 1;
+      } else {
+        btn.style.opacity = 0;
+        setTimeout(()=>{btn.style.display='none';},300);
+      }
+    });
+  </script>
+
+</body>
+</html>
